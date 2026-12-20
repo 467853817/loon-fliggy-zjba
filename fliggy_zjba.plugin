@@ -1,0 +1,12 @@
+#!name = 飞猪浙BA稳定补丁
+#!desc = 远程改写指定飞猪详情接口响应。不依赖本地脚本文件。安装后打开 MitM 并信任证书。
+#!author = 467853817
+#!homepage = https://github.com/467853817/loon-fliggy-zjba
+#!date = 2026-12-21
+#!loon_version = 3.2.1(762)
+
+[Script]
+http-response ^https:\/\/acs\.m\.taobao\.com(?::443)?\/gw\/(?:mtop\.fliggy\.traveldetail\.taobao\.dynamic\.banner|fliggy\.combined\.ip\.detail|mtop\.fliggy\.traveldetail\.ultron\.detail\.firstscreen\.get|mtop\.fliggy\.traveldetail\.vacation\.sku\.get|fliggy\.concert\.detail\.sku\.layer|fliggy\.concert\.ip\.button)\/1\.0(?:\?.*)?$ script-path=https://cdn.jsdelivr.net/gh/467853817/loon-fliggy-zjba@main/fliggy_zjba_http.js,requires-body=true,timeout=10,tag=飞猪浙BA响应改写
+
+[Mitm]
+hostname = acs.m.taobao.com
