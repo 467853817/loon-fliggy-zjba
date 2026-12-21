@@ -21,6 +21,7 @@
 | `fliggy_zjba.plugin` | Loon 插件，JS 从 jsDelivr CDN 拉取 |
 | `fliggy_zjba_github.plugin` | Loon 插件，JS 从 GitHub raw 拉取 |
 | `fliggy_zjba.sgmodule` | Surge 模块，JS 从 jsDelivr Fastly 拉取 |
+| `fliggy_zjba_gcore.sgmodule` | Surge 模块，JS 从 jsDelivr Gcore 拉取 |
 | `fliggy_zjba_github.sgmodule` | Surge 模块，JS 从 GitHub raw 拉取 |
 | `ProxyPin_飞猪浙BA_稳定补丁.json` | ProxyPin 本地导入，JS 已内嵌 |
 | `ProxyPin_飞猪浙BA_稳定补丁_remote.json` | ProxyPin 远程 JS 导入，指向仓库里的 `fliggy_zjba_proxypin.js` |
@@ -71,7 +72,7 @@ https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fcdn.jsdelivr.net%2Fg
 
 ## Surge
 
-需要先确认仓库根目录里存在 `fliggy_zjba.sgmodule` 或 `fliggy_zjba_github.sgmodule`。
+需要先确认仓库根目录里存在 `fliggy_zjba.sgmodule`、`fliggy_zjba_gcore.sgmodule` 或 `fliggy_zjba_github.sgmodule`。
 
 入口：模块 → 安装新模块 → 粘贴 URL；或者在 Safari 打开下面的一键链接。
 
@@ -82,6 +83,14 @@ https://fastly.jsdelivr.net/gh/467853817/loon-fliggy-zjba@main/fliggy_zjba.sgmod
 一键安装：
 
 surge:///install-module?url=https%3A%2F%2Ffastly.jsdelivr.net%2Fgh%2F467853817%2Floon-fliggy-zjba%40main%2Ffliggy_zjba.sgmodule
+
+Gcore 模块：
+
+https://gcore.jsdelivr.net/gh/467853817/loon-fliggy-zjba@main/fliggy_zjba_gcore.sgmodule
+
+一键安装：
+
+surge:///install-module?url=https%3A%2F%2Fgcore.jsdelivr.net%2Fgh%2F467853817%2Floon-fliggy-zjba%40main%2Ffliggy_zjba_gcore.sgmodule
 
 GitHub raw 模块：
 
