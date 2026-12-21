@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "飞猪浙BA稳定补丁（远程JS）",
+  "url": [
+    "^https://acs\\.m\\.taobao\\.com(?::443)?/gw/mtop\\.fliggy\\.traveldetail\\.taobao\\.dynamic\\.banner/1\\.0$",
+    "^https://acs\\.m\\.taobao\\.com(?::443)?/gw/fliggy\\.combined\\.ip\\.detail/1\\.0$",
+    "^https://acs\\.m\\.taobao\\.com(?::443)?/gw/mtop\\.fliggy\\.traveldetail\\.ultron\\.detail\\.firstscreen\\.get/1\\.0$",
+    "^https://acs\\.m\\.taobao\\.com(?::443)?/gw/mtop\\.fliggy\\.traveldetail\\.vacation\\.sku\\.get/1\\.0$",
+    "^https://acs\\.m\\.taobao\\.com(?::443)?/gw/fliggy\\.concert\\.detail\\.sku\\.layer/1\\.0$",
+    "^https://acs\\.m\\.taobao\\.com(?::443)?/gw/fliggy\\.concert\\.ip\\.button/1\\.0$"
+  ],
+  "remoteUrl": "https://fastly.jsdelivr.net/gh/467853817/loon-fliggy-zjba@main/fliggy_zjba_proxypin.js"
+}

@@ -1,0 +1,10 @@
+#!name=飞猪浙BA稳定补丁
+#!desc=飞猪浙BA 6 个详情接口响应改写，脚本从 jsDelivr Fastly 拉取。启用后打开 MITM 并信任 Surge 根证书。
+#!author=467853817
+#!homepage=https://github.com/467853817/loon-fliggy-zjba
+
+[MITM]
+hostname = %APPEND% acs.m.taobao.com
+
+[Script]
+FliggyZJBA = type=http-response,pattern=^https:\/\/acs\.m\.taobao\.com(?::443)?\/gw\/(?:mtop\.fliggy\.traveldetail\.taobao\.dynamic\.banner|fliggy\.combined\.ip\.detail|mtop\.fliggy\.traveldetail\.ultron\.detail\.firstscreen\.get|mtop\.fliggy\.traveldetail\.vacation\.sku\.get|fliggy\.concert\.detail\.sku\.layer|fliggy\.concert\.ip\.button)\/1\.0(?:\?.*)?$,requires-body=true,max-size=10485760,timeout=10,engine=jsc,script-update-interval=86400,script-path=https://fastly.jsdelivr.net/gh/467853817/loon-fliggy-zjba@main/fliggy_zjba_http.js
